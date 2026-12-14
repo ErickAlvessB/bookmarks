@@ -1,0 +1,7 @@
+Django
+easy-thumbnails
+social-auth-app-django
+django_extensions
+django-debug-toolbar
+Werkzeug
+pyOpenSSL

@@ -1,0 +1,18 @@
+# Ambiente virtual e variáveis de ambiente
+venv/
+.venv/
+env/
+.env
+local_settings.py
+
+# Arquivos gerados pelo Python e Django
+__pycache__/
+*.pyc
+*.log
+*.pot
+staticfiles/
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
